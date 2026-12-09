@@ -67,6 +67,12 @@
             
 			// wsp celu (viewer.scene.view.getPivot()):
             //viewer.scene.view.lookAt(-19.6139, 10.75790, 4.7586);
+
+            // kamera startowa: bez tego kamera stoi w 0,0,0, a chmura lezy na wysokosci ok. 126-134 m, wiec nic nie widac.
+            // Srodek chmury to ok. (0, 0, 130). Lepsze wspolrzedne mozna odczytac z konsoli (F12):
+            // viewer.scene.view.position i viewer.scene.view.getPivot()
+            viewer.scene.view.position.set(0, -200, 260);
+            viewer.scene.view.lookAt(0, 0, 130);
         });
 	</script>
 </body>
