@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-	<title>Potree Viewer - Piętro 1 GitHub</title>
+	<title>GLAMPING - chmura poglądowa</title>
 
 	<!-- Ladowanie lokalnych stylow menu i interfejsu -->
 	<link rel="stylesheet" type="text/css" href="./build/potree/potree.css">
@@ -51,14 +51,14 @@
 		});
 		
 		// ladowanie chmury
-		Potree.loadPointCloud("./pointclouds/pietro1/metadata.json", "pietro1", function(e){
+		Potree.loadPointCloud("./pointclouds/glamping/metadata.json", "glamping", function(e){
             viewer.scene.addPointCloud(e.pointcloud);
             
             let material = e.pointcloud.material;
             material.size = 0.5; //wielkosc punktow
             material.pointSizeType = Potree.PointSizeType.ADAPTIVE;
             material.shape = Potree.PointShape.CIRCLE; //moze byc SQUARE
-            material.activeAttributeName = "elevation"; //mozna wybrac z GUI lista rozwijalna: attribute w zakladce scene->pietro1
+            material.activeAttributeName = "elevation"; //mozna wybrac z GUI lista rozwijalna: attribute w zakladce scene->glamping
             
             // stworzenie boxu przycinajacego
             let volume = new Potree.BoxVolume();
