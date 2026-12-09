@@ -1,0 +1,278 @@
+INFO(chunker_countsort_laszip.cpp:176): counting MC_pietro1_cleand_and_subsample50.laz, first point: 0, num points: 1'000'000
+INFO(chunker_countsort_laszip.cpp:176): counting MC_pietro1_cleand_and_subsample50.laz, first point: 1'000'000, num points: 1'000'000
+INFO(chunker_countsort_laszip.cpp:176): counting MC_pietro1_cleand_and_subsample50.laz, first point: 2'000'000, num points: 534'613
+INFO(indexer.cpp:1656): start indexing chunk r002
+filesize: 1'709'028
+min: -65.112800000000007, -14.108149999999998, -1.675
+max: -55.818650000000005, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r004
+filesize: 4'814
+min: -55.818650000000005, -23.4023, -1.675
+max: -46.524500000000003, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r020
+filesize: 1'106'118
+min: -65.112800000000007, -4.8139999999999965, -1.675
+max: -55.818650000000005, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r006
+filesize: 2'425'067
+min: -55.818650000000005, -14.108149999999998, -1.675
+max: -46.524500000000003, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r024
+filesize: 1'810'151
+min: -55.818650000000005, -4.8139999999999965, -1.675
+max: -46.524500000000003, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r022
+filesize: 747'475
+min: -65.112800000000007, 4.4801500000000054, -1.675
+max: -55.818650000000005, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r000
+filesize: 8'758
+min: -65.112800000000007, -23.4023, -1.675
+max: -55.818650000000005, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r026
+filesize: 1'093'561
+min: -55.818650000000005, 4.4801500000000054, -1.675
+max: -46.524500000000003, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r040
+filesize: 556'336
+min: -46.524500000000003, -23.4023, -1.675
+max: -37.230350000000001, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r042
+filesize: 3'588'779
+min: -46.524500000000003, -14.108149999999998, -1.675
+max: -37.230350000000001, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r044
+filesize: 1'287'890
+min: -37.230350000000001, -23.4023, -1.675
+max: -27.936199999999999, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r060
+filesize: 2'312'286
+min: -46.524500000000003, -4.8139999999999965, -1.675
+max: -37.230350000000001, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r046
+filesize: 2'539'762
+min: -37.230350000000001, -14.108149999999998, -1.675
+max: -27.936199999999999, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r062
+filesize: 1'916'175
+min: -46.524500000000003, 4.4801500000000054, -1.675
+max: -37.230350000000001, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r000
+INFO(indexer.cpp:1699): finished indexing chunk r004
+INFO(indexer.cpp:1656): start indexing chunk r064
+filesize: 1'592'912
+min: -37.230350000000001, -4.8139999999999965, -1.675
+max: -27.936199999999999, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r404
+filesize: 2'712'486
+min: -18.642049999999998, -23.4023, -1.675
+max: -9.3478999999999957, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r2
+filesize: 1'610'486
+min: -65.112800000000007, 13.774300000000007, -1.675
+max: -27.936199999999999, 50.950900000000019, 35.50160000000001
+INFO(indexer.cpp:1656): start indexing chunk r400
+filesize: 1'898'079
+min: -27.936199999999999, -23.4023, -1.675
+max: -18.642049999999998, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r402
+filesize: 2'774'488
+min: -27.936199999999999, -14.108149999999998, -1.675
+max: -18.642049999999998, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r066
+filesize: 2'575'461
+min: -37.230350000000001, 4.4801500000000054, -1.675
+max: -27.936199999999999, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r406
+filesize: 3'057'035
+min: -18.642049999999998, -14.108149999999998, -1.675
+max: -9.3478999999999957, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r420
+filesize: 2'287'346
+min: -27.936199999999999, -4.8139999999999965, -1.675
+max: -18.642049999999998, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r040
+INFO(indexer.cpp:1699): finished indexing chunk r022
+INFO(indexer.cpp:1699): finished indexing chunk r026
+INFO(indexer.cpp:1699): finished indexing chunk r044
+INFO(indexer.cpp:1656): start indexing chunk r422
+filesize: 2'302'107
+min: -27.936199999999999, 4.4801500000000054, -1.675
+max: -18.642049999999998, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r424
+filesize: 2'208'060
+min: -18.642049999999998, -4.8139999999999965, -1.675
+max: -9.3478999999999957, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r020
+INFO(indexer.cpp:1699): finished indexing chunk r2
+INFO(indexer.cpp:1656): start indexing chunk r426
+filesize: 2'339'546
+min: -18.642049999999998, 4.4801500000000054, -1.675
+max: -9.3478999999999957, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r440
+filesize: 2'733'250
+min: -9.3478999999999957, -23.4023, -1.675
+max: -0.053749999999993747, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4421
+filesize: 302'383
+min: -9.3478999999999957, -14.108149999999998, 2.9720750000000011
+max: -4.7008249999999947, -9.4610749999999975, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4420
+filesize: 853'847
+min: -9.3478999999999957, -14.108149999999998, -1.675
+max: -4.7008249999999947, -9.4610749999999975, 2.9720750000000011
+INFO(indexer.cpp:1699): finished indexing chunk r064
+INFO(indexer.cpp:1699): finished indexing chunk r4421
+INFO(indexer.cpp:1699): finished indexing chunk r002
+INFO(indexer.cpp:1699): finished indexing chunk r062
+INFO(indexer.cpp:1656): start indexing chunk r4422
+filesize: 706'904
+min: -9.3478999999999957, -9.4610749999999975, -1.675
+max: -4.7008249999999947, -4.8139999999999965, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4423
+filesize: 268'279
+min: -9.3478999999999957, -9.4610749999999975, 2.9720750000000011
+max: -4.7008249999999947, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r4423
+INFO(indexer.cpp:1699): finished indexing chunk r024
+INFO(indexer.cpp:1699): finished indexing chunk r400
+INFO(indexer.cpp:1656): start indexing chunk r4424
+filesize: 1'029'094
+min: -4.7008249999999947, -14.108149999999998, -1.675
+max: -0.053749999999993747, -9.4610749999999975, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4425
+filesize: 55'477
+min: -4.7008249999999947, -14.108149999999998, 2.9720750000000011
+max: -0.053749999999993747, -9.4610749999999975, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r4425
+INFO(indexer.cpp:1656): start indexing chunk r4426
+filesize: 1'105'509
+min: -4.7008249999999947, -9.4610749999999975, -1.675
+max: -0.053749999999993747, -4.8139999999999965, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4427
+filesize: 15'747
+min: -4.7008249999999947, -9.4610749999999975, 2.9720750000000011
+max: -0.053749999999993747, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r4427
+INFO(indexer.cpp:1699): finished indexing chunk r422
+INFO(indexer.cpp:1699): finished indexing chunk r4422
+INFO(indexer.cpp:1699): finished indexing chunk r4420
+INFO(indexer.cpp:1656): start indexing chunk r444
+filesize: 1'864'903
+min: -0.053749999999993747, -23.4023, -1.675
+max: 9.2404000000000082, -14.108149999999998, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r446
+filesize: 3'032'443
+min: -0.053749999999993747, -14.108149999999998, -1.675
+max: 9.2404000000000082, -4.8139999999999965, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4600
+filesize: 548'071
+min: -9.3478999999999957, -4.8139999999999965, -1.675
+max: -4.7008249999999947, -0.16692499999999555, 2.9720750000000011
+INFO(indexer.cpp:1699): finished indexing chunk r066
+INFO(indexer.cpp:1656): start indexing chunk r4601
+filesize: 306'501
+min: -9.3478999999999957, -4.8139999999999965, 2.9720750000000011
+max: -4.7008249999999947, -0.16692499999999555, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r424
+INFO(indexer.cpp:1656): start indexing chunk r4602
+filesize: 688'228
+min: -9.3478999999999957, -0.16692499999999555, -1.675
+max: -4.7008249999999947, 4.4801500000000054, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4603
+filesize: 228'781
+min: -9.3478999999999957, -0.16692499999999555, 2.9720750000000011
+max: -4.7008249999999947, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r4424
+INFO(indexer.cpp:1699): finished indexing chunk r4603
+INFO(indexer.cpp:1699): finished indexing chunk r426
+INFO(indexer.cpp:1699): finished indexing chunk r4600
+INFO(indexer.cpp:1656): start indexing chunk r4604
+filesize: 1'062'038
+min: -4.7008249999999947, -4.8139999999999965, -1.675
+max: -0.053749999999993747, -0.16692499999999555, 2.9720750000000011
+INFO(indexer.cpp:1699): finished indexing chunk r4601
+INFO(indexer.cpp:1699): finished indexing chunk r420
+INFO(indexer.cpp:1699): finished indexing chunk r4426
+INFO(indexer.cpp:1699): finished indexing chunk r006
+INFO(indexer.cpp:1699): finished indexing chunk r4602
+INFO(indexer.cpp:1656): start indexing chunk r4606
+filesize: 597'429
+min: -4.7008249999999947, -0.16692499999999555, -1.675
+max: -0.053749999999993747, 4.4801500000000054, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4641
+filesize: 177'886
+min: -0.053749999999993747, -4.8139999999999965, 2.9720750000000011
+max: 4.5933250000000072, -0.16692499999999555, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r462
+filesize: 2'598'603
+min: -9.3478999999999957, 4.4801500000000054, -1.675
+max: -0.053749999999993747, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4642
+filesize: 818'612
+min: -0.053749999999993747, -0.16692499999999555, -1.675
+max: 4.5933250000000072, 4.4801500000000054, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4605
+filesize: 167'272
+min: -4.7008249999999947, -4.8139999999999965, 2.9720750000000011
+max: -0.053749999999993747, -0.16692499999999555, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4607
+filesize: 453'183
+min: -4.7008249999999947, -0.16692499999999555, 2.9720750000000011
+max: -0.053749999999993747, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4640
+filesize: 781'144
+min: -0.053749999999993747, -4.8139999999999965, -1.675
+max: 4.5933250000000072, -0.16692499999999555, 2.9720750000000011
+INFO(indexer.cpp:1699): finished indexing chunk r4641
+INFO(indexer.cpp:1699): finished indexing chunk r4605
+INFO(indexer.cpp:1699): finished indexing chunk r060
+INFO(indexer.cpp:1699): finished indexing chunk r4607
+INFO(indexer.cpp:1699): finished indexing chunk r404
+INFO(indexer.cpp:1656): start indexing chunk r4644
+filesize: 648'962
+min: 4.5933250000000072, -4.8139999999999965, -1.675
+max: 9.2404000000000082, -0.16692499999999555, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4643
+filesize: 484'532
+min: -0.053749999999993747, -0.16692499999999555, 2.9720750000000011
+max: 4.5933250000000072, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r4646
+filesize: 653'950
+min: 4.5933250000000072, -0.16692499999999555, -1.675
+max: 9.2404000000000082, 4.4801500000000054, 2.9720750000000011
+INFO(indexer.cpp:1656): start indexing chunk r4645
+filesize: 161'907
+min: 4.5933250000000072, -4.8139999999999965, 2.9720750000000011
+max: 9.2404000000000082, -0.16692499999999555, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r4645
+INFO(indexer.cpp:1656): start indexing chunk r4647
+filesize: 179'684
+min: 4.5933250000000072, -0.16692499999999555, 2.9720750000000011
+max: 9.2404000000000082, 4.4801500000000054, 7.6191500000000021
+INFO(indexer.cpp:1699): finished indexing chunk r4647
+INFO(indexer.cpp:1699): finished indexing chunk r4606
+INFO(indexer.cpp:1699): finished indexing chunk r440
+INFO(indexer.cpp:1699): finished indexing chunk r444
+INFO(indexer.cpp:1699): finished indexing chunk r4643
+INFO(indexer.cpp:1699): finished indexing chunk r4640
+INFO(indexer.cpp:1699): finished indexing chunk r4642
+INFO(indexer.cpp:1699): finished indexing chunk r406
+INFO(indexer.cpp:1699): finished indexing chunk r042
+INFO(indexer.cpp:1656): start indexing chunk r466
+filesize: 1'813'718
+min: -0.053749999999993747, 4.4801500000000054, -1.675
+max: 9.2404000000000082, 13.774300000000007, 7.6191500000000021
+INFO(indexer.cpp:1656): start indexing chunk r6
+filesize: 2'701'234
+min: -27.936199999999999, 13.774300000000007, -1.675
+max: 9.2404000000000082, 50.950900000000019, 35.50160000000001
+INFO(indexer.cpp:1699): finished indexing chunk r4604
+INFO(indexer.cpp:1699): finished indexing chunk r4644
+INFO(indexer.cpp:1699): finished indexing chunk r402
+INFO(indexer.cpp:1699): finished indexing chunk r4646
+INFO(indexer.cpp:1699): finished indexing chunk r046
+INFO(indexer.cpp:1699): finished indexing chunk r446
+INFO(indexer.cpp:1699): finished indexing chunk r466
+INFO(indexer.cpp:1699): finished indexing chunk r462
+INFO(indexer.cpp:1699): finished indexing chunk r6
