@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-	<title>GLAMPING - chmura poglądowa</title>
+	<title>Potree Viewer - Piętro 1 GitHub</title>
 
 	<!-- Ladowanie lokalnych stylow menu i interfejsu -->
 	<link rel="stylesheet" type="text/css" href="./build/potree/potree.css">
@@ -51,22 +51,51 @@
 		});
 		
 		// ladowanie chmury
-		Potree.loadPointCloud("./pointclouds/glamping/metadata.json", "glamping", function(e){
+		Potree.loadPointCloud("./pointclouds/pietro1/metadata.json", "pietro1", function(e){
             viewer.scene.addPointCloud(e.pointcloud);
             
             let material = e.pointcloud.material;
             material.size = 0.5; //wielkosc punktow
             material.pointSizeType = Potree.PointSizeType.ADAPTIVE;
             material.shape = Potree.PointShape.CIRCLE; //moze byc SQUARE
-            material.activeAttributeName = "elevation"; //mozna wybrac z GUI lista rozwijalna: attribute w zakladce scene->glamping
+            material.activeAttributeName = "elevation"; //mozna wybrac z GUI lista rozwijalna: attribute w zakladce scene->pietro1
             
+            // stworzenie boxu przycinajacego
+            let volume = new Potree.BoxVolume();
+            // wsp bounding box
+			// aby odczytac wsp z gui mozna f12 i w konsoli wpisac: "console.log(viewer.scene.volumes.map(v => ({position: v.position, scale: v.scale, rotation: v.rotation})));"
+            volume.position.set(-28.418, 0.559, 0.384);
+			volume.rotation.set(0, 0, -0.126); //uwaga w radianach, mozna odczytac z konsoli przegladarki f12. W GUI jest w stopniach
+            volume.scale.set(76.89, 38.99, 3.35);
+            volume.clip = true; // ukrycie punktow poza boxem ale trzeba wlaczyc tez na dole "viewer.setClipTask(Potree.ClipTask.SHOW_INSIDE);"
+			volume.visible = false; //wylaczenie ramek boundingboxa i wylaczenie mozliwosci edycji w gui
+
+            // dodanie boxu do sceny
+            viewer.scene.addVolume(volume);
+            
+
+			//ustawienie barwy elevation na sztywno
+			//material.elevationRange = [-1.68, 3.85];
+
+			//ustawienie barwy elevation wzgledem Z bounding box
+			let zCenter = volume.position.z; //srodek boundingboxa w osi Z
+			let zHalfHeight = volume.scale.z / 2; //polowa wysokosci boxa
+			let zMin = zCenter - zHalfHeight; //minZ boundingboxa
+            let zMax = zCenter + zHalfHeight; //maxZ boundingboxa
+			material.elevationRange = [zMin, zMax]; //przypisanie wartosci Z do barwy kolorow
+
+			
+            // w Potree obiekt: 'ClipTask' (make clip volume) w metadanych boxu w scenie (ukrycie punktow spoza boxu)
+            viewer.setClipTask(Potree.ClipTask.SHOW_INSIDE);
+            
+            // Kamera na boundingbox (0.7 wskazuje jak duże powiekszenie startowe bedzie - 1 jest default im nizej tym blizej)
+            // viewer.zoomTo(volume, 0.7);
 			
 			//a tu kamera na sztywno dla wszystkich pieter startowa najlepsza
             // wsp pozycji (viewer.scene.view.position)
-            //viewer.scene.view.position.set(4.0695473, -52.2307, 35.5619);
-            
-			// wsp celu (viewer.scene.view.getPivot()):
-            //viewer.scene.view.lookAt(-19.6139, 10.75790, 4.7586);
+            viewer.scene.view.position.set(4.0695473, -52.2307, 35.5619);
+            // wsp celu (viewer.scene.view.getPivot()):
+            viewer.scene.view.lookAt(-19.6139, 10.75790, 4.7586);
         });
 	</script>
 </body>
