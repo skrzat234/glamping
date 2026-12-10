@@ -55,7 +55,7 @@
             viewer.scene.addPointCloud(e.pointcloud);
             
             let material = e.pointcloud.material;
-            material.size = 0.5; //wielkosc punktow
+            material.size = 1; //wielkosc punktow, przewaznie 0.5 ale dla rzadkich chmur 1.0 jest lepsze
             material.pointSizeType = Potree.PointSizeType.ADAPTIVE;
             material.shape = Potree.PointShape.CIRCLE; //moze byc SQUARE
             material.activeAttributeName = "rgba"; //kolory RGB z chmury; inne opcje (np. "elevation lub rgba") w GUI: scene->glamping->attribute
